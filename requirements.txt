@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+pymongo
+pymupdf
+Pillow
+pytesseract
+langgraph
+langchain-openai
+python-dotenv
+redis
+celery
+slowapi
